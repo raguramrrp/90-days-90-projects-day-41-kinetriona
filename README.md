@@ -206,12 +206,6 @@ Starts PostgreSQL 16 + KINETRIONA on `http://localhost:8041`.
 
 ---
 
-## Learning Outcomes & Technical Skills
-
-- **Full-Stack Architecture**: FastAPI, React 18, TypeScript, TanStack Query, SQLAlchemy 2.0, Alembic migrations, WebSockets.
-- **Applied Industrial ML**: Imbalanced failure classification benchmarking, Isolation Forest anomaly detection, equipment-grouped RUL regression without leakage, feature contribution attribution.
-- **Quality Assurance**: Pytest API/workflow tests, Vitest component testing, Playwright cross-viewport verification.
-
 ## License
 
 MIT License — see [LICENSE](LICENSE).

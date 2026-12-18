@@ -39,16 +39,17 @@ Unplanned equipment downtime in pumps, motors, compressors, fans, and conveyors 
 
 ## Screenshots (`1920 × 1080`, 16:9 — Excluded from Git Tree)
 
-> Per repository policy, `screenshots/` is listed in `.gitignore` so image binaries are **not** pushed into the repository tree. Drag and drop the 8 main `1920×1080` (16:9) PNGs from your local `screenshots/` folder into GitHub's README editor to attach them cleanly via GitHub media links:
+> Per repository policy, `screenshots/` is listed in `.gitignore` so image binaries are **not** pushed into the repository tree. Because GitHub's `user-attachments` image CDN only accepts uploads through the GitHub web editor (not via `git push`), drag and drop these **9** `1920 × 1080` (16:9) PNGs from your local `screenshots/` folder into the **Screenshots** section on GitHub's `README.md` web editor and click **Commit changes**:
 
-1. **Plant Overview & 3D Map + Top Critical Component Warning** — `01_plant_overview_3d.png`
-2. **Bottling Plant Operations & Control Console (15 Zones, Mass Balance & Live Stock)** — `02_operations_console.png`
-3. **Zone 08: Rinsing, 10-Head Rotary Filling & Capping** — `03_zone08_filling_line.png`
-4. **Zone 11: Carton Erector, Case Packer, Case Sealer & Robot Cell** — `04_zone11_packaging.png`
-5. **Zones 12–14: Pallet Wrapper, Multi-Tier Rack & Forklift Shuttle Dispatch** — `05_zone13_14_dispatch.png`
-6. **Asset Profile & Predictive Intelligence** — `06_asset_detail.png`
-7. **Sensor Telemetry & Thresholds** — `07_sensor_telemetry.png`
-8. **Reliability Analytics & Reports (MTBF, MTTR, Availability, Exports)** — `08_reliability_reports.png`
+1. **Plant Overview & 3D Map + Top Critical Component Warning** — `screenshots/01_plant_overview_3d.png`
+2. **Bottling Plant Operations & Control Console (15 Zones, Mass Balance & Live Stock)** — `screenshots/02_operations_console.png`
+3. **Zone 08: Rinsing, 10-Head Rotary Filling & Capping** — `screenshots/03_zone08_filling_line.png`
+4. **Zone 11: Carton Erector, Case Packer, Case Sealer & Robot Cell** — `screenshots/04_zone11_packaging.png`
+5. **Zones 12–14: Pallet Wrapper, Multi-Tier Rack & Forklift Shuttle Dispatch** — `screenshots/05_zone13_14_dispatch.png`
+6. **Asset Profile & Predictive Intelligence** — `screenshots/06_asset_detail.png`
+7. **Sensor Telemetry & Thresholds** — `screenshots/07_sensor_telemetry.png`
+8. **Reliability Analytics & Reports (MTBF, MTTR, Availability, Exports)** — `screenshots/08_reliability_reports.png`
+9. **3D Close-Up: `P-104` Centrifugal Pump & `RO-V34` Membrane Vessel Skid** — `screenshots/closeup_01_p104_ro_detail.png`
 
 ---
 

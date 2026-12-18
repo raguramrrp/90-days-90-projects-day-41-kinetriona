@@ -1,0 +1,33 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: kinetriona
+      POSTGRES_PASSWORD: kinetriona_change_me
+      POSTGRES_DB: kinetriona
+    ports:
+      - "5432:5432"
+    volumes:
+      - kinetriona_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kinetriona"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  kinetriona:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://kinetriona:kinetriona_change_me@postgres:5432/kinetriona
+      SECRET_KEY: replace-this-in-production
+      CORS_ORIGINS: http://localhost:8041,http://127.0.0.1:8041
+    ports:
+      - "8041:8041"
+    volumes:
+      - ./data:/app/data
+
+volumes:
+  kinetriona_pgdata:

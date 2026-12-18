@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Local Databases
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/uploads/
+data/models/*.joblib
+!data/models/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+playwright-report/
+test-results/
+
+# Logs, Screenshots & OS
+screenshots/
+*.log
+.DS_Store
+Thumbs.db
